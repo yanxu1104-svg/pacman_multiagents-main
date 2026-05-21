@@ -1,0 +1,4 @@
+include:
+  - project: 'ai2026/ci-config'
+    file: '/pipelines/pacman_multiagents.yml'
+    ref: 'main'
